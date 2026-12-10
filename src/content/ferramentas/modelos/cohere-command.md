@@ -2,6 +2,7 @@
 name: "Cohere Command"
 description: "A família Command da Cohere — Command A+ (MoE aberto, Apache 2.0), Command A, Reasoning, Vision e Translate — focada em uso empresarial, RAG e multilíngue, verificada em fonte oficial."
 pubDate: 2026-09-24
+updatedDate: 2026-12-10
 vendor: "Cohere"
 category: "Modelos de IA"
 pricing: "Aberto (Apache 2.0) + API paga"
@@ -15,22 +16,22 @@ featured: true
 
 ## Todos os modelos
 
-**Verificado em 24/09/2026** na [documentação da Cohere](https://docs.cohere.com/docs/models) e no [anúncio do Command A+](https://cohere.com/blog/command-a-plus).
+**Verificado em 10/12/2026** na [documentação da Cohere](https://docs.cohere.com/docs/models), no [anúncio do Command A+](https://cohere.com/blog/command-a-plus) e na [pricing oficial](https://cohere.com/pricing) — preços e modelos mudam; confirme na fonte.
 
-| Modelo | Contexto | Aberto? | Para quê |
-|---|---|---|---|
-| Command A+ (05-2026) | 128k | Sim (Apache 2.0) | Flagship MoE: visão + raciocínio + tradução + agêntico |
-| Command A (03-2025) | 256k | Sim (Apache 2.0) | Uso de ferramentas, RAG, multilíngue |
-| Command A Reasoning (08-2025) | 256k | — | 1º modelo de raciocínio da Cohere |
-| Command A Vision (07-2025) | 128k | — | Gráficos, Q&A de documentos, OCR |
-| Command A Translate (08-2025) | 8k | — | Tradução em 23 idiomas |
-| North Mini Code | 256k | — | Código agêntico |
+| Modelo | Contexto | Aberto? | Preço | Para quê |
+|---|---|---|---|---|
+| Command A+ (05-2026) | 128k | Sim (Apache 2.0) | **Gratuito na API, dentro dos limites de taxa** | Flagship MoE: visão + raciocínio + tradução + agêntico |
+| Command A (03-2025) | 256k | Sim (Apache 2.0) | **US$ 2,50 / US$ 10 por 1M de tokens** | Uso de ferramentas, RAG, multilíngue |
+| Command A Reasoning (08-2025) | 256k | — | — | 1º modelo de raciocínio da Cohere |
+| Command A Vision (07-2025) | 128k | — | — | Gráficos, Q&A de documentos, OCR |
+| Command A Translate (08-2025) | 8k | — | — | Tradução em 23 idiomas |
+| North Mini Code | 256k | — | — | Código agêntico |
 
 O **Command A+** tem **25B de parâmetros ativos** (218B no total, MoE) e amplia a cobertura multilíngue de 23 para **48 idiomas**.
 
 ## Preço
 
-Os modelos abertos (Command A+, Command A) têm **custo zero de licença** para self-host — você paga só a infraestrutura. Para a API da Cohere, os preços por token estão na [pricing oficial](https://cohere.com/pricing) (a linha legada Command R+ ficava em torno de US$ 2,50/1M entrada e US$ 10/1M saída; confirme os valores atuais na fonte).
+Os modelos abertos (Command A+, Command A) têm **custo zero de licença** para self-host — você paga só a infraestrutura. Na API da Cohere, o **Command A+ é gratuito dentro dos limites de taxa** (trial e produção) — não há preço por token para ele. O **Command A custa US$ 2,50 de entrada e US$ 10 de saída por milhão de tokens** (confirmado nos docs do modelo). Produção em escala vai por **Model Vault** (hospedagem dedicada, preço por GPU, sob consulta) ou contato com vendas. A página oficial de preços foi reestruturada e hoje não traz mais tabela de preço por token — por isso os valores acima citam a fonte de cada um. **Não use como preço da Cohere os valores de hosts terceiros** (por exemplo, US$ 0,30/US$ 1,50 para o A+ em agregadores): esse é o preço do host, não da Cohere.
 
 ## Lançamento
 

@@ -1,7 +1,8 @@
 ---
 name: "Alibaba Qwen"
-description: "A família Qwen da Alibaba — o flagship fechado Qwen3.8-Max e os modelos abertos da linha 3.6 — com contexto de até 1M, arquitetura MoE e benchmarks verificados em fonte oficial."
+description: "A família Qwen da Alibaba — o flagship fechado Qwen4-Max e os modelos abertos da linha 3.6 — com contexto de até 1M, arquitetura MoE e benchmarks verificados em fonte oficial."
 pubDate: 2026-09-24
+updatedDate: 2026-12-10
 vendor: "Alibaba"
 category: "Modelos de IA"
 pricing: "Aberto (linha 3.6) + API (Alibaba Cloud)"
@@ -11,7 +12,7 @@ url: "https://qwen.ai"
 featured: true
 ---
 
-**Qwen** é a família de modelos da Alibaba e uma das mais completas do ecossistema aberto: combina um **flagship proprietário** (Qwen3.8-Max, acessado por API) com uma linha de **modelos abertos** (série 3.6, com pesos no Hugging Face e no ModelScope). Cobre desde modelos densos compactos até um MoE de escala massiva, com forte desempenho em código e tarefas multilíngues.
+**Qwen** é a família de modelos da Alibaba e uma das mais completas do ecossistema aberto: combina um **flagship proprietário** (Qwen4-Max, acessado por API) com uma linha de **modelos abertos** (série 3.6, com pesos no Hugging Face e no ModelScope). Cobre desde modelos densos compactos até um MoE de escala massiva, com forte desempenho em código e tarefas multilíngues.
 
 ## Todos os modelos e specs
 
@@ -19,15 +20,27 @@ featured: true
 
 | Modelo | Parâmetros | Contexto | Aberto? | Acesso |
 |---|---|---|---|---|
+| **Qwen4-Max** | — | **até 1M** | Não | **API Alibaba Cloud** |
 | Qwen3.8-Max | 2,4T total / 95B ativos (MoE) | até 1M | Não | API Alibaba Cloud |
 | Qwen3.6-35B-A3B | 35B (MoE) | grande | Sim | HF / ModelScope / API (qwen3.6-flash) |
 | Qwen3.6-27B | 27B (denso) | 262k nativo / até ~1M | Sim | HF / ModelScope |
 
-O **3.8-Max** é o topo proprietário; a **linha 3.6** entrega os pesos abertos para self-host — inclusive um 27B denso que roda em hardware acessível.
+O **Qwen4-Max** é o novo flagship proprietário; o **3.8-Max** segue como o topo anterior. A **linha 3.6** entrega os pesos abertos para self-host — inclusive um 27B denso que roda em hardware acessível.
+
+## Preços da API
+
+Preços por 1 milhão de tokens. **Verificado em 10/12/2026** na [pricing oficial do Model Studio](https://www.alibabacloud.com/help/en/model-studio/model-pricing) — preços mudam; confirme na fonte.
+
+| Modelo | Input — Internacional (US$/1M) | Output — Internacional (US$/1M) | Input — Global (US$/1M) | Output — Global (US$/1M) |
+|---|---|---|---|---|
+| **Qwen4-Max** | **1,50** | **4,50** | **1,413** | **4,24** |
+| Qwen3.8-Max | 2 | 6 | 1,65 | 4,951 |
+
+Contexto de até 1M nos dois flagships. Cache: acerto de cache custa 10% da entrada; criação de cache explícito, 125%. Batch tem 50% de desconto. Esta página não tinha tabela de preços antes desta atualização — os valores acima são a primeira versão verificada.
 
 ## Lançamento
 
-O **Qwen3.8-Max** foi anunciado em **agosto de 2026** como o maior e mais capaz modelo da Alibaba até então. Os abertos **Qwen3.6-27B** (abril de 2026) e **Qwen3.6-35B-A3B** vieram antes, consolidando a estratégia de manter aberto e fechado em paralelo.
+O **Qwen4-Max** é o novo flagship da família, listado na pricing oficial do Model Studio em 10/12/2026 — 25% mais barato que o Qwen3.8-Max na tabela internacional. O **Qwen3.8-Max** foi anunciado em **agosto de 2026** como o maior e mais capaz modelo da Alibaba até então. Os abertos **Qwen3.6-27B** (abril de 2026) e **Qwen3.6-35B-A3B** vieram antes, consolidando a estratégia de manter aberto e fechado em paralelo.
 
 ## Benchmarks (Qwen3.8-Max)
 

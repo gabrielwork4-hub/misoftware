@@ -2,6 +2,7 @@
 name: "xAI Grok"
 description: "A família Grok da xAI — Grok 4.7 e as versões 4.x — modelos fechados com contexto de 500k a 1M, integração ao X e preços por token verificados em fonte oficial."
 pubDate: 2026-09-24
+updatedDate: 2026-12-10
 vendor: "xAI"
 category: "Modelos de IA"
 pricing: "Pago por token (API) + Grok no X"
@@ -15,16 +16,18 @@ featured: true
 
 ## Todos os modelos e preços
 
-Preços por 1M de tokens (o preço sobe acima de 200k tokens de contexto). **Verificado em 24/09/2026** na [documentação da xAI](https://docs.x.ai/docs/models) — preços mudam; confirme na fonte.
+Preços por 1M de tokens (o preço sobe acima de 200k tokens de contexto). **Verificado em 10/12/2026** na [pricing oficial da xAI](https://docs.x.ai/docs/pricing) (página atualizada em 08/12/2026) — preços mudam; confirme na fonte.
 
-| Modelo | Input (US$/1M) | Output (US$/1M) | Contexto | Para quê |
-|---|---|---|---|---|
-| Grok 4.7 | 2 (<200k) / 4 | 6 (<200k) / 12 | 500k | Flagship: código, agêntico, conhecimento |
-| Grok 4.6 | 2 / 4 | 6 / 12 | 500k | Geração anterior |
-| Grok 4.5 | 2 / 4 | 6 / 12 | 500k | Geração anterior |
-| Grok 4.3 | 1,25 / 2,50 | 2,50 / 5 | 1M | Econômico, contexto maior |
-| Grok 4.20 | 1,25 / 2,50 | 2,50 / 5 | 1M | Raciocínio/não-raciocínio |
-| Grok Build 0.1 | 1 / 2 | 2 / 4 | 256k | Especializado em código |
+| Modelo | Input (US$/1M) | Cache (US$/1M) | Output (US$/1M) | Contexto | Para quê |
+|---|---|---|---|---|---|
+| Grok 4.7 | 2 (<200k) / 4 | **0,50 (<200k) / 1,00** | 6 (<200k) / 12 | 500k | Flagship: código, agêntico, conhecimento |
+| Grok 4.6 | 2 / 4 | — | 6 / 12 | 500k | Geração anterior |
+| Grok 4.5 | 2 / 4 | — | 6 / 12 | 500k | Geração anterior |
+| Grok 4.3 | 1,25 / 2,50 | — | 2,50 / 5 | 1M | Econômico, contexto maior |
+| Grok 4.20 | 1,25 / 2,50 | — | 2,50 / 5 | 1M | Raciocínio/não-raciocínio |
+| Grok Build 0.1 | 1 / 2 | — | 2 / 4 | 256k | Especializado em código |
+
+Os preços do Grok 4.7 **não mudaram** nesta verificação — a novidade é o cache de entrada, que a versão anterior desta página não listava. Os demais modelos são mantidos com a verificação anterior, de 24/09/2026, até confirmação rotulada na fonte oficial.
 
 Imagem, vídeo e voz são tratados por APIs separadas; os modelos de texto acima aceitam **texto e imagem** na entrada, com saída em texto.
 

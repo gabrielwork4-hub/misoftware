@@ -1,8 +1,8 @@
 ---
 name: "Anthropic Claude"
-description: "Família Claude da Anthropic (Opus 5.5, Sonnet 5.5, Haiku 4.5, Fable 5.1): preços, benchmarks, contexto de 1M e o que muda no Claude Code com limites e mods"
+description: "Família Claude da Anthropic (Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5): preços, benchmarks, contexto de 1M e o que muda no Claude Code com limites e mods"
 pubDate: 2026-09-24
-updatedDate: 2026-10-06
+updatedDate: 2026-12-10
 vendor: "Anthropic"
 category: "Modelos de IA"
 pricing: "Pago por token (API) + Claude.ai"
@@ -12,26 +12,32 @@ url: "https://www.anthropic.com"
 featured: true
 ---
 
-**Claude** é a família de modelos de linguagem da Anthropic, acessada pela API, pelo Claude.ai e pelas principais nuvens. São modelos **fechados**, reconhecidos por desempenho em código, trabalho agêntico de longo horizonte e fidelidade a instruções. Em setembro de 2026 a linha atual reúne quatro modelos, todos com entrada de texto e imagem, saída em texto, uso de ferramentas e *thinking* adaptativo.
+**Claude** é a família de modelos de linguagem da Anthropic, acessada pela API, pelo Claude.ai e pelas principais nuvens. São modelos **fechados**, reconhecidos por desempenho em código, trabalho agêntico de longo horizonte e fidelidade a instruções. A linha atual reúne os modelos 5.2 (Fable e Mythos), a família 5.5 (Opus, Sonnet e Haiku) e o Fable 5.1 anterior, todos com entrada de texto e imagem, saída em texto, uso de ferramentas e *thinking* adaptativo.
 
 ## Todos os modelos e preços
 
-Preços de entrada/saída por 1 milhão de tokens. **Verificado em 29/09/2026** na [documentação oficial da Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) — preços mudam; confirme na fonte.
+Preços de entrada/saída por 1 milhão de tokens. **Verificado em 10/12/2026** na [pricing oficial da Anthropic](https://docs.claude.com/en/docs/about-claude/pricing) — preços mudam; confirme na fonte.
 
 | Modelo | Input (US$/1M) | Output (US$/1M) | Contexto | Saída máx. | Para quê |
 |---|---|---|---|---|---|
-| Fable 5.1 | 10 | 50 | 1M | 128k | Raciocínio e agêntico exigente |
+| **Fable 5.2** | **8** | **40** | 1M | 128k | **Raciocínio e agêntico exigente (novo)** |
+| **Mythos 5.2** | **8** | **40** | 1M | 128k | **Novo modelo da linha 5.2** |
+| Fable 5.1 | 10 | 50 | 1M | 128k | Raciocínio e agêntico exigente (anterior) |
 | Opus 5.5 | 4 | 20 | 1M | 128k | Código longo e trabalho de conhecimento |
 | Sonnet 5.5 | 2 | 10 | 1M | 128k | Rápido e barato para tarefas bem delimitadas e código |
-| Haiku 4.5 | 1 | 5 | 200k | 64k | O mais rápido, quase-fronteira |
+| **Haiku 5.5** | **0,10 / 0,50¹** | **0,50 / 2,50¹** | — | — | **O mais rápido, quase-fronteira (substitui o Haiku 4.5)** |
 
-A escala vai do **Haiku** (mais rápido e barato) ao **Fable 5.1** (raciocínio de ponta), com **Opus** e **Sonnet** no meio. Modelos anteriores (Sonnet 5, Opus 5, Opus 4.x, Sonnet 4.x) seguem disponíveis como *legacy*, com uma exceção já marcada: em **30/09/2026** a Anthropic avisou que o **Claude Sonnet 4.5** (`claude-sonnet-4-5-20250929`) será **aposentado na API em 30/11/2026**, com o `claude-sonnet-5-5` como substituto recomendado ([página de descontinuações](https://platform.claude.com/docs/en/about-claude/model-deprecations)). Quem ainda chama o Sonnet 4.5 deve revisar o [checklist de migração para o Sonnet 5.5](/noticias/claude-sonnet-5-5-lancamento-preco-o-que-muda/).
+¹ Preço do Haiku 5.5 por faixa de tamanho do prompt: até 100k tokens, US$ 0,10 de entrada e US$ 0,50 de saída; acima de 100k, US$ 0,50 e US$ 2,50. Contexto e saída máxima não confirmados na pricing oficial em 10/12/2026. Cache do Fable 5.2: US$ 0,20 por milhão de tokens em cache hit. Cache do Sonnet 5.5: **US$ 0,10 em cache hit** (não US$ 0,20, como dizia a versão anterior desta página) e US$ 2,50 em escrita.
+
+A escala vai do **Haiku 5.5** (mais rápido e barato) ao **Fable 5.2** (raciocínio de ponta), com **Opus** e **Sonnet** no meio. Modelos anteriores (Sonnet 5, Opus 5, Opus 4.x, Sonnet 4.x) seguem disponíveis como *legacy*, com uma exceção já marcada: em **30/09/2026** a Anthropic avisou que o **Claude Sonnet 4.5** (`claude-sonnet-4-5-20250929`) será **aposentado na API em 30/11/2026**, com o `claude-sonnet-5-5` como substituto recomendado ([página de descontinuações](https://platform.claude.com/docs/en/about-claude/model-deprecations)). Quem ainda chama o Sonnet 4.5 deve revisar o [checklist de migração para o Sonnet 5.5](/noticias/claude-sonnet-5-5-lancamento-preco-o-que-muda/).
 
 ## Lançamento
 
+**Claude Fable 5.2 e Mythos 5.2** são os modelos novos da linha, listados na pricing oficial em 10/12/2026 a US$ 8 de entrada e US$ 40 de saída por milhão de tokens — mais baratos que o Fable 5.1 (US$ 10 / US$ 50). O **Haiku 5.5** substitui o Haiku 4.5 (US$ 1 / US$ 5), com preço por faixa a partir de US$ 0,10 / US$ 0,50.
+
 **Claude Opus 5.5** foi anunciado em **22 de setembro de 2026**, abrindo a família Claude 5.5. Segundo a Anthropic, entrega o nível do Fable 5.1 na maior parte do trabalho e custa cerca de **40% menos** para operar que o Opus 5. Está disponível na API, no Claude.ai e nas nuvens AWS, Google Cloud e Azure.
 
-**Claude Sonnet 5.5** foi lançado em **28 de setembro de 2026**, como segundo modelo da família Claude 5.5. Mantém o preço do Sonnet 5 (US$ 2/US$ 10 por milhão de tokens; cache: US$ 0,20 leitura e US$ 2,50 escrita), mas, segundo a Anthropic, gera respostas mais de 30% mais rápido e custa até 30% menos por tarefa por usar menos tokens. Marcou 70,6% no Terminal-Bench 4.0, acima do Opus 5.5 nesse teste, e 55,5% no CursorBench 4.0 ([anúncio oficial](https://www.anthropic.com/claude-sonnet-5-5)). O ID na API é `claude-sonnet-5-5`, e a migração tem mudanças que quebram código (`thinking: disabled` e `tool_choice` forçado passam a dar erro 400). O **Claude Haiku 5.5** foi prometido para "as próximas semanas", sem data. Detalhes, benchmarks e checklist de migração: [Claude Sonnet 5.5: lançamento, preço e o que muda](/noticias/claude-sonnet-5-5-lancamento-preco-o-que-muda/).
+**Claude Sonnet 5.5** foi lançado em **28 de setembro de 2026**, como segundo modelo da família Claude 5.5. Mantém o preço do Sonnet 5 (US$ 2/US$ 10 por milhão de tokens; cache: US$ 0,10 leitura e US$ 2,50 escrita), mas, segundo a Anthropic, gera respostas mais de 30% mais rápido e custa até 30% menos por tarefa por usar menos tokens. Marcou 70,6% no Terminal-Bench 4.0, acima do Opus 5.5 nesse teste, e 55,5% no CursorBench 4.0 ([anúncio oficial](https://www.anthropic.com/claude-sonnet-5-5)). O ID na API é `claude-sonnet-5-5`, e a migração tem mudanças que quebram código (`thinking: disabled` e `tool_choice` forçado passam a dar erro 400). Detalhes, benchmarks e checklist de migração: [Claude Sonnet 5.5: lançamento, preço e o que muda](/noticias/claude-sonnet-5-5-lancamento-preco-o-que-muda/).
 
 ## Claude Code e disponibilidade em ferramentas de código (setembro e outubro de 2026)
 
@@ -78,7 +84,7 @@ Pelo preço por token, o Sonnet 5.5 custa metade do Opus 5.5. A Anthropic ainda 
 
 ## Modalidades e arquitetura
 
-Todos os modelos atuais aceitam **texto e imagem** na entrada e produzem texto, com **uso de ferramentas** e **1M de tokens de contexto** (200k no Haiku). O diferencial de operação é o *thinking* adaptativo: o modelo decide quanto "pensar" antes de responder, ajustável por um parâmetro de esforço — útil em tarefas de raciocínio, dispensável em tarefas simples.
+Todos os modelos atuais aceitam **texto e imagem** na entrada e produzem texto, com **uso de ferramentas** e **1M de tokens de contexto** (exceto o Haiku 5.5, cujo contexto não foi confirmado na pricing oficial em 10/12/2026 — ver tabela). O diferencial de operação é o *thinking* adaptativo: o modelo decide quanto "pensar" antes de responder, ajustável por um parâmetro de esforço — útil em tarefas de raciocínio, dispensável em tarefas simples.
 
 ## Características de teste e limites
 

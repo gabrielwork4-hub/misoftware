@@ -78,14 +78,14 @@ Preços de entrada/saída por 1 milhão de tokens, do modelo *flagship* de cada 
 | Família | Criador | Flagship | Contexto | Preço in / out (US$/1M) | Aberto? |
 |---|---|---|---|---|---|
 | [GPT](/ferramentas/modelos/openai-gpt/) | OpenAI | GPT-6.2 Astra⁹ | grande | 8 / 40 | Não |
-| [Claude](/ferramentas/modelos/anthropic-claude/) | Anthropic | Opus 5.5 | 1M | 4 / 20 | Não |
+| [Claude](/ferramentas/modelos/anthropic-claude/) | Anthropic | Opus 5.5¹⁰ | 1M | 4 / 20 | Não |
 | [Gemini](/ferramentas/modelos/google-gemini/) | Google | Gemini 4 Carbon⁸ | 1M | 4 / 20¹ | Não |
 | [Grok](/ferramentas/modelos/xai-grok/) | xAI | Grok 4.7 | 500k | 2 / 6⁶ | Não |
 | [Nova](/ferramentas/modelos/amazon-nova/) | Amazon | Nova Premier | 1M | 1,20 / 4,80 | Não |
 | [Llama](/ferramentas/modelos/meta-llama/) | Meta | Llama 4 | até 10M² | self-host³ | Sim |
-| [Mistral](/ferramentas/modelos/mistral/) | Mistral AI | Mistral Large 3 | ver card | 0,5 / 1,5 | Sim |
+| [Mistral](/ferramentas/modelos/mistral/) | Mistral AI | Mistral Large 4 | 1M | 0,70 / 2,10 | Sim |
 | [DeepSeek](/ferramentas/modelos/deepseek/) | DeepSeek | V4-Pro-0813 | 1M | 0,66 / 1,98⁴ | Sim |
-| [Qwen](/ferramentas/modelos/qwen/) | Alibaba | Qwen3.8-Max | até 1M | API⁵ | Parcial⁵ |
+| [Qwen](/ferramentas/modelos/qwen/) | Alibaba | Qwen4-Max⁵ | até 1M | 1,50 / 4,50⁵ | Parcial⁵ |
 | [Command](/ferramentas/modelos/cohere-command/) | Cohere | Command A+ | 128k | self-host³ | Sim |
 | [Gemma](/ferramentas/modelos/google-gemma/) | Google | Gemma 4 (31B) | até 256k | self-host³ | Sim |
 | [Phi](/ferramentas/modelos/microsoft-phi/) | Microsoft | Phi-4 | até 128k⁷ | self-host³ | Sim |
@@ -94,26 +94,27 @@ Preços de entrada/saída por 1 milhão de tokens, do modelo *flagship* de cada 
 ² Llama 4 Scout anuncia janela de até 10M tokens.
 ³ Modelos abertos (Llama, Mistral, Cohere Command, Gemma, Phi) não têm preço de licença: o custo depende do provedor de inferência ou do seu próprio hardware.
 ⁴ DeepSeek: preço fora de pico; no horário de pico é o dobro.
-⁵ Qwen3.8-Max (fechado) é acessado pela API da Alibaba Cloud; a linha 3.6 é aberta e gratuita para self-host — por isso "Parcial".
+⁵ Qwen4-Max (fechado) é o novo flagship, acessado pela API da Alibaba Cloud: Internacional US$ 1,50/US$ 4,50, Global US$ 1,413/US$ 4,24 por milhão de tokens. O Qwen3.8-Max segue listado (Internacional US$ 2/US$ 6). A linha 3.6 é aberta e gratuita para self-host — por isso "Parcial".
 ⁶ Grok 4.7 sobe para US$ 4/12 acima de 200k tokens de contexto.
 ⁷ Phi: contexto de até 128k na linha Phi-3; confira o valor por modelo no card da Phi-4.
 ⁸ O Gemini 4 Argon (US$ 4 / 20) será descontinuado em 15/12/2026; a partir dessa data as chamadas de API são roteadas automaticamente para o Gemini 4 Carbon, às mesmas tarifas. Veja a [página do Gemini](/ferramentas/modelos/google-gemini/).
 ⁹ Em 10/12/2026 o flagship da OpenAI na pricing oficial é o GPT-6.2 Astra (US$ 8 / 40, cache de entrada a US$ 0,40), mais barato que o GPT-6 Astra (US$ 10 / 50). O GPT-6.2 Sol acompanha o preço do GPT-6.1 Sol (US$ 2 / 10, cache US$ 0,10), o modelo recomendado para código e agentes na linha GPT-6. Veja a [notícia](/noticias/gpt-6-1-sol-lancamento-preco-o-que-muda/).
+¹⁰ Claude: os novos Fable 5.2 e Mythos 5.2 custam US$ 8/US$ 40 por milhão de tokens (mais baratos que o Fable 5.1, US$ 10/US$ 50). O Haiku 4.5 foi substituído pelo Haiku 5.5, com preço por faixa a partir de US$ 0,10/US$ 0,50. O cache do Sonnet 5.5 é US$ 0,10 em cache hit.
 
 ## As famílias, uma a uma
 
 Cada família tem sua página com lançamento, preços por tier, características de teste e para quem faz sentido:
 
 - **[OpenAI — GPT](/ferramentas/modelos/openai-gpt/):** a linha GPT-6.2/6.1/6 (Astra, GPT-6.2 Sol, GPT-6.1 Sol e Luna) mais os modelos de raciocínio da série o. Ecossistema mais amplo e integrado ao ChatGPT.
-- **[Anthropic — Claude](/ferramentas/modelos/anthropic-claude/):** Opus 5.5, Sonnet 5 e Haiku 4.5. Forte em código, trabalho agêntico longo e seguir instruções com fidelidade.
+- **[Anthropic — Claude](/ferramentas/modelos/anthropic-claude/):** Fable 5.2 e Mythos 5.2 (novos), Opus 5.5, Sonnet 5.5 e Haiku 5.5. Forte em código, trabalho agêntico longo e seguir instruções com fidelidade.
 - **[Google — Gemini](/ferramentas/modelos/google-gemini/):** família Gemini 4 (Carbon e Neon) e Gemini 3, com contexto de 1M e tiers Flash de baixo custo; o Gemini 4 Argon será descontinuado em 15/12/2026 e substituído pelo Carbon. Integrada ao Google Cloud e ao Workspace.
 - **[Meta — Llama](/ferramentas/modelos/meta-llama/):** família aberta (open weights) com arquitetura MoE e contexto de até 10M. Baixe os pesos e rode no seu ambiente quando privacidade ou custo em escala pesam mais que o topo absoluto.
-- **[Mistral AI](/ferramentas/modelos/mistral/):** a desenvolvedora europeia com a estratégia mais aberta — generalistas sob Apache 2.0/MIT, do compacto Ministral ao Large 3.
+- **[Mistral AI](/ferramentas/modelos/mistral/):** a desenvolvedora europeia com a estratégia mais aberta — generalistas sob Apache 2.0/MIT, do compacto Ministral ao Large 4.
 - **[DeepSeek](/ferramentas/modelos/deepseek/):** modelos abertos (MIT) com raciocínio embutido e a melhor relação capacidade/custo em código, por API baratíssima ou self-host.
-- **[Alibaba — Qwen](/ferramentas/modelos/qwen/):** combina flagship fechado (Qwen3.8-Max) e linha aberta (3.6), forte em multimodal e multilíngue.
+- **[Alibaba — Qwen](/ferramentas/modelos/qwen/):** combina flagship fechado (Qwen4-Max) e linha aberta (3.6), forte em multimodal e multilíngue.
 - **[xAI — Grok](/ferramentas/modelos/xai-grok/):** flagship fechado (Grok 4.7) com integração ao X e acesso a dados em tempo real.
 - **[Amazon Nova](/ferramentas/modelos/amazon-nova/):** os modelos próprios da AWS, multimodais e focados em preço/desempenho dentro do Bedrock.
-- **[Cohere — Command](/ferramentas/modelos/cohere-command/):** foco empresarial (RAG, multilíngue), com o flagship Command A+ aberto sob Apache 2.0.
+- **[Cohere — Command](/ferramentas/modelos/cohere-command/):** foco empresarial (RAG, multilíngue), com o flagship Command A+ aberto sob Apache 2.0 e gratuito na API dentro dos limites de taxa.
 - **[Google — Gemma](/ferramentas/modelos/google-gemma/):** os modelos abertos do Google (2B a 31B), compactos e multimodais, feitos para rodar localmente.
 - **[Microsoft — Phi](/ferramentas/modelos/microsoft-phi/):** *small language models* abertos (MIT) que priorizam raciocínio eficiente em hardware modesto e no edge.
 
