@@ -2,6 +2,7 @@
 title: "Automação com n8n: workflows e integrações"
 description: "Aprenda a avaliar e operar workflows no n8n com triggers, APIs, webhooks, IA, credenciais, tratamento de erro e governança."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Automação"
 silo: automacao
@@ -15,7 +16,9 @@ sources:
   - "https://docs.n8n.io/flow-logic/error-handling/"
 ---
 
-O n8n é uma plataforma de automação: conecta sistemas, transforma dados e executa workflows. Ele acelera o primeiro protótipo, mas não elimina desenho de processo, segurança ou operação. Antes de criar nós, descreva qual evento inicia o fluxo, qual saída é esperada e como uma falha será identificada e recuperada.
+Operar o n8n é manter workflows que não quebram em silêncio: cada fluxo tem um evento que o inicia, uma saída esperada e um caminho de erro testado. Antes de criar nós, descreva qual evento inicia o fluxo, qual saída é esperada e como uma falha será identificada e recuperada. Este guia é o manual de operação — triggers, credenciais, integrações, IA, cloud ou self-hosted e testes.
+
+Se você ainda está decidindo se o n8n é a ferramenta certa, a definição, os prós e contras e a comparação com as alternativas estão no [review do n8n](/ferramentas/n8n/). Aqui, a premissa é outra: você já escolheu o n8n e precisa operá-lo como software de produção.
 
 ## Comece por um workflow reversível
 
@@ -57,9 +60,20 @@ Use IA em uma etapa delimitada para classificar, extrair ou transformar conteúd
 
 Não delegue ao modelo uma ação irreversível sem aprovação. Um workflow visual pode parecer simples, mas a operação precisa deixar claro quem pode alterar o fluxo e quem responde quando ele falhar.
 
-## Cloud ou self-hosted?
+## Quem opera o quê: cloud ou self-hosted?
 
-Compare responsabilidade operacional, dados, backup, atualizações, disponibilidade, custo e suporte. Self-hosting oferece controle, mas também exige cuidar de infraestrutura e segurança. Cloud reduz parte da operação, mas requer análise de planos, limites, residência de dados e dependência do fornecedor.
+A decisão não é "qual é melhor", e sim quem fica com cada responsabilidade. Antes de escolher, esclareça quem cuida de cada item — e só depois compare planos e preços no [review do n8n](/ferramentas/n8n/).
+
+| Responsabilidade | n8n Cloud | Self-hosted |
+|---|---|---|
+| Backup e restauração | fornecedor | você |
+| Atualizações e upgrades | fornecedor | você |
+| Disponibilidade e monitoramento | fornecedor | você |
+| Credenciais e acesso | você | você |
+| Logs e auditoria | você | você |
+| Residência dos dados | conforme o plano | sua infraestrutura |
+
+Self-hosting oferece controle total, mas cada linha da tabela que fica com você é uma rotina operacional a manter. Cloud reduz parte da operação, mas exige análise de planos, limites, residência de dados e dependência do fornecedor.
 
 ## Teste antes de ampliar
 

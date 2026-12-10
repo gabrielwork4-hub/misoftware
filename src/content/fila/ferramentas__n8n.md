@@ -2,6 +2,7 @@
 title: "n8n: review da plataforma de automação"
 description: "Review do n8n: os pontos fortes (visual + código, self-hosting), os pontos de atenção operacionais e para quem a plataforma realmente faz sentido."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Ferramentas"
 silo: ferramentas
@@ -65,4 +66,4 @@ O n8n é adequado para automações internas, integrações personalizadas e equ
 
 ## Próximo passo
 
-Coloque a mão na massa com o [primeiro workflow no n8n](/tutoriais/n8n-primeiro-workflow/), desenhe [workflows operacionais](/automacao/workflows/) confiáveis e revise os critérios no hub de [ferramentas de automação](/ferramentas/automacao/).
+Decidiu pelo n8n? O passo seguinte é operacional: comece pelo [primeiro workflow no n8n](/tutoriais/n8n-primeiro-workflow/) e siga o manual de operação no hub de [automação com n8n](/automacao/n8n/) — triggers, credenciais, integrações, IA e testes antes de ampliar. Para desenhar fluxos confiáveis em geral, revise os critérios em [workflows operacionais](/automacao/workflows/).
