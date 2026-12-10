@@ -2,6 +2,7 @@
 title: "Arquitetura de software: decisões, padrões e trade-offs"
 description: "Aprenda a tomar decisões de arquitetura por contexto, registrar alternativas e desenhar sistemas que possam evoluir e ser operados."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento
@@ -13,6 +14,32 @@ sources:
   - "https://www.iso.org/standard/50508.html"
   - "https://c4model.com/"
   - "https://12factor.net/"
+faq:
+  - q: "Quando vale separar um sistema em microsserviços?"
+    a: >-
+      Quando escala, isolamento, autonomia de deploy ou fronteiras
+      organizacionais exigem a separação. Com o domínio ainda sendo entendido
+      e a equipe pequena, um monólito modular costuma ser mais eficiente. A
+      decisão é custo de mudança, falha e operação no cenário concreto — não
+      "microsserviços" como sinônimo de arquitetura madura.
+  - q: "O que é um ADR e quando escrever um?"
+    a: >-
+      Um Architecture Decision Record registra contexto, decisão, alternativas
+      consideradas e consequências. Escreva para decisões com custo de
+      reversão, e revise quando o gatilho de revisão registrado no próprio ADR
+      acontecer.
+  - q: "Arquitetura é só desenho de diagrama?"
+    a: >-
+      Não. O diagrama representa as decisões, mas o que importa é o motivo da
+      escolha, os contratos entre módulos e a operação — logs, métricas,
+      backups, deploy e rollback entram no desenho inicial, não depois.
+  - q: "Qual padrão escolher: DDD, hexagonal ou orientado a eventos?"
+    a: >-
+      Depende do problema. DDD organiza o sistema em torno do domínio;
+      hexagonal isola o núcleo da infraestrutura; eventos desacoplam
+      componentes ao custo de consistência eventual e observabilidade mais
+      difícil. Nenhum padrão é gratuito — o critério é sempre o custo de
+      mudança e operação.
 ---
 
 Arquitetura é o conjunto de decisões que define como um sistema evolui, publica dados, responde a falhas e atende seus usuários. Um diagrama pode representar essas decisões, mas não substitui o motivo pelo qual uma alternativa foi escolhida.

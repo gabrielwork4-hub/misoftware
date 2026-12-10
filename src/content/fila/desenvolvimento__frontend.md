@@ -2,6 +2,7 @@
 title: "Desenvolvimento Front-end: performance e arquitetura"
 description: "Front-end com foco no que importa: escolher a renderização certa, componentes com responsabilidade clara, acessibilidade e performance mensurável."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento
@@ -12,6 +13,28 @@ draft: false
 sources:
   - "https://developer.mozilla.org/en-US/docs/Learn"
   - "https://web.dev/learn/"
+faq:
+  - q: "SSG, SSR ou Islands: qual renderização escolher?"
+    a: >-
+      Depende de cache, custo, latência e complexidade: HTML estático no
+      build, gerado sob demanda no servidor, ou página estática com ilhas de
+      interatividade. É a decisão mais consequente do front-end — a matriz de
+      decisão está no artigo de SSG, SSR e Islands no Astro.
+  - q: "O que são Core Web Vitals?"
+    a: >-
+      LCP (tempo até o maior conteúdo aparecer), INP (resposta a clique ou
+      toque sem travar) e CLS (estabilidade do layout enquanto carrega). São
+      as métricas que o Google usa para medir experiência de página.
+  - q: "Acessibilidade é uma etapa final do projeto?"
+    a: >-
+      Não. É uma restrição de design desde o início: navegação por teclado,
+      contraste, foco visível e semântica correta. Não é uma camada final — é
+      parte da decisão de componente.
+  - q: "Front-end precisa se preocupar com SEO?"
+    a: >-
+      Sim. HTML significativo sem depender de JavaScript é uma das dimensões
+      de qualidade do front-end, junto com experiência, acessibilidade e
+      manutenção — e é o que permite a indexação do conteúdo.
 ---
 
 Front-end é a camada onde conteúdo, interação e desempenho encontram o usuário — e onde a maioria das decisões de arquitetura vira experiência percebida. Uma boa escolha equilibra quatro forças que costumam competir: experiência, acessibilidade, SEO e manutenção. O erro comum é otimizar uma delas (geralmente animação e sofisticação visual) e pagar caro nas outras três.

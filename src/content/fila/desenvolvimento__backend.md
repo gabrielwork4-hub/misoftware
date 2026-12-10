@@ -2,6 +2,7 @@
 title: "Desenvolvimento Back-end: APIs e serviços confiáveis"
 description: "Back-end confiável em quatro pilares: contratos claros, validação na borda, integrações idempotentes e operação observável."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento
@@ -12,6 +13,30 @@ draft: false
 sources:
   - "https://developer.mozilla.org/en-US/docs/Learn/Server-side"
   - "https://12factor.net/"
+faq:
+  - q: "O que torna um back-end confiável?"
+    a: >-
+      Contratos claros, validação na borda, integrações idempotentes e
+      operação observável. A diferença entre um serviço estável e um
+      imprevisível quase nunca está na lógica principal — está no cuidado com
+      as bordas: o que entra, o que pode ser repetido e o que acontece quando
+      uma dependência cai.
+  - q: "Por que idempotência importa em APIs?"
+    a: >-
+      Porque entregas se repetem: serviços falam via APIs, webhooks e filas, e
+      toda entrega pode chegar duas vezes. Sem idempotência, um retry vira um
+      efeito duplicado — uma cobrança a mais, um e-mail repetido.
+  - q: "O que um contrato de API precisa documentar?"
+    a: >-
+      Método e rota, autenticação e autorização, entrada e saída, catálogo de
+      erros, limites e compatibilidade de versão — e o comportamento sob
+      timeout e dependência indisponível, incluindo o caminho infeliz, não só
+      o sucesso.
+  - q: "Quando definir timeout, retries e alertas?"
+    a: >-
+      Antes do primeiro deploy, não depois do primeiro incidente. Defina
+      timeout, retries com limite, logs correlacionados, alertas e
+      procedimento de recuperação antes de publicar.
 ---
 
 Um back-end confiável não é o que tem o código mais elegante — é o que define contratos, valida entradas, autoriza ações, trata falhas e deixa evidência suficiente para diagnóstico. A diferença entre um serviço estável e um imprevisível quase nunca está na lógica principal; está no cuidado com as bordas: o que entra, o que pode ser repetido e o que acontece quando uma dependência cai.

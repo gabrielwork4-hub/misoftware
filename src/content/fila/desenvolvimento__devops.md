@@ -2,6 +2,7 @@
 title: "DevOps: CI/CD, deploy e observabilidade"
 description: "DevOps na prática: pipeline com etapas claras, ambientes e secrets separados, deploy com rollback e observabilidade."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento
@@ -12,6 +13,29 @@ draft: false
 sources:
   - "https://docs.github.com/en/actions"
   - "https://docs.docker.com/"
+faq:
+  - q: "O que um pipeline de CI/CD precisa validar?"
+    a: >-
+      Lint, testes, build, artefato e deploy, com fronteiras claras e feedback
+      rápido primeiro. O que roda em cada etapa segue a pirâmide de testes —
+      e o pipeline bloqueia a publicação quando falhas relevantes permanecem.
+  - q: "Como separar ambientes sem vazar secrets?"
+    a: >-
+      Configuração isolada por ambiente e segredos por mecanismo seguro —
+      nunca no código ou no log — com permissões mínimas e identidade de
+      curta duração quando disponível. Um vazamento raramente vem de um ataque
+      sofisticado; vem de um token com permissão demais impresso num log.
+  - q: "O que é deploy blue-green e canary?"
+    a: >-
+      Blue-green mantém dois ambientes idênticos e troca entre eles
+      instantaneamente; canary libera a nova versão para uma fração dos
+      usuários antes de todos. Os dois reduzem o risco de cada publicação, e
+      infraestrutura como código torna os ambientes reprodutíveis.
+  - q: "Deploy sem rollback é seguro?"
+    a: >-
+      Não. Deploy sem rollback definido é aposta: antes de automatizar a
+      entrega, saiba como desfazê-la — qual artefato anterior restaurar, qual
+      a condição de voltar atrás e quem decide e executa.
 ---
 
 DevOps conecta desenvolvimento e operação por automação, feedback rápido e responsabilidade compartilhada. O objetivo não é ter muitas ferramentas — é reduzir o tempo entre escrever código e vê-lo funcionando em produção com segurança, e o tempo entre uma falha e a recuperação. Duas métricas resumem a saúde: frequência de entrega e tempo de recuperação.

@@ -2,6 +2,7 @@
 title: "Agentes Operacionais: IA em workflows com controle"
 description: "Quando usar agentes operacionais em processos reais, como limitar permissões e ferramentas, e como aumentar autonomia sem perder rastreabilidade e rollback."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Automação"
 silo: automacao
@@ -13,6 +14,28 @@ sources:
   - "https://platform.openai.com/docs/guides/function-calling"
   - "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   - "https://www.nist.gov/itl/ai-risk-management-framework"
+faq:
+  - q: "Quando usar um agente operacional em vez de um workflow?"
+    a: >-
+      Quando há variação real, múltiplas fontes de informação e valor claro em
+      decisões intermediárias — e cada ação pode ser revista ou desfeita. Se o
+      caminho é previsível e o custo de um erro é alto, use uma regra ou um
+      workflow determinístico.
+  - q: "Como começar com agentes em produção sem risco?"
+    a: >-
+      Em modo sugestão: o agente monta o plano e uma pessoa aprova cada ação.
+      Depois, libere ações de baixo risco e reversíveis, e só amplie a
+      autonomia depois que a avaliação mostrar resultado consistente.
+  - q: "Quais limites mínimos um agente operacional precisa declarar?"
+    a: >-
+      Permissões mínimas com credenciais separadas por agente, ferramentas com
+      contratos explícitos e argumentos validados no servidor, orçamento de
+      passos, tempo, custo e contexto, critério de parada e auditoria completa
+      — entrada, ferramenta escolhida, resultado e motivo da próxima decisão.
+  - q: "O que o agente deve fazer quando não tem evidência suficiente?"
+    a: >-
+      Parar e pedir esclarecimento. Pedir esclarecimento é melhor que inventar
+      uma ação — um agente operacional que inventa vira risco operacional.
 ---
 
 Um agente operacional é um agente que atua dentro de um processo real da empresa: ele lê sistemas, decide um próximo passo e chama ferramentas que produzem efeitos. Por isso, ele não é um experimento — é um componente de produção, e precisa de escopo, permissões, logs, aprovação e rollback como qualquer outro. A diferença entre um agente operacional útil e um risco operacional está inteiramente no controle que o cerca.
