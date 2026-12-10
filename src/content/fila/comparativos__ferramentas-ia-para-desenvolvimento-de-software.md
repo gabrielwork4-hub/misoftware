@@ -55,7 +55,7 @@ faq:
       revisão de código e testes.
 ---
 
-Uma stack de IA para desenvolvimento não é uma ferramenta — é um conjunto de ferramentas cobrindo etapas diferentes do ciclo: entender requisitos, explorar o código, implementar, testar, revisar e observar em produção. O erro comum é escolher pela demonstração mais impressionante de uma única ferramenta e tentar usá-la para tudo. A pergunta melhor é: qual camada do meu trabalho tem mais atrito, e qual ferramenta reduz esse atrito específico?
+Uma stack de IA para desenvolvimento não é uma ferramenta — é um conjunto de ferramentas cobrindo etapas diferentes do ciclo: **entender, implementar, testar, revisar e operar**. **Isto não é um ranking de editores: é a stack por camada.** O erro comum é escolher pela demonstração mais impressionante de uma única ferramenta e tentar usá-la para tudo. A pergunta melhor é: qual camada do meu trabalho tem mais atrito, e qual ferramenta reduz esse atrito específico? Para escolher o editor em si, use o método em [melhores editores de código com IA](/comparativos/melhores-editores-codigo-ia/).
 
 ## As camadas da stack
 
@@ -97,4 +97,4 @@ Não substitua o processo inteiro de uma vez. Comece com **uma tarefa repetitiva
 
 ## Próximo passo
 
-Escolha o editor com [melhores editores de código com IA](/comparativos/melhores-editores-codigo-ia/) e [Cursor vs Windsurf](/comparativos/cursor-vs-windsurf/); organize a stack completa no hub de [ferramentas para desenvolvimento](/ferramentas/desenvolvimento/).
+Escolha o editor com o método em [melhores editores de código com IA](/comparativos/melhores-editores-codigo-ia/) e o duelo [Cursor vs Windsurf](/comparativos/cursor-vs-windsurf/); organize a stack completa no hub de [ferramentas para desenvolvimento](/ferramentas/desenvolvimento/). Os critérios usados aqui seguem a nossa [metodologia de avaliação de ferramentas de IA](/artigos/como-avaliamos-ferramentas-de-ia/).

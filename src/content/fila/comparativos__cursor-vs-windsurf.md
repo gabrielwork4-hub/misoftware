@@ -2,6 +2,7 @@
 title: "Cursor vs Windsurf: qual editor de código com IA escolher"
 description: "Comparação orientada a tarefas entre Cursor e Windsurf: contexto do repositório, fluxos com agente e controle sobre as mudanças — testado no seu código."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Ferramentas"
 silo: ferramentas
@@ -55,7 +56,7 @@ faq:
       IA.
 ---
 
-Cursor (da Anysphere) e Windsurf (da Codeium) disputam o mesmo espaço: editores de código com IA construídos sobre a base do VS Code, com chat consciente do repositório, edição em múltiplos arquivos e fluxos com agente. São muito parecidos na superfície — por isso a decisão não deve partir da lista de recursos, e sim de como cada um se comporta no **seu** repositório, no seu modo de trabalhar.
+Cursor (da Anysphere) e Windsurf (da Codeium) disputam o mesmo espaço: editores de código com IA construídos sobre a base do VS Code, com chat consciente do repositório, edição em múltiplos arquivos e fluxos com agente. **Este texto compara só esses dois, nas mesmas tarefas, sem reescrever o método** — o método de comparação está em [melhores editores de código com IA](/comparativos/melhores-editores-codigo-ia/), e a stack completa, por camada, em [ferramentas de IA para desenvolvimento](/comparativos/ferramentas-ia-para-desenvolvimento-de-software/). São muito parecidos na superfície — por isso a decisão não deve partir da lista de recursos, e sim de como cada um se comporta no **seu** repositório, no seu modo de trabalhar.
 
 ## O que realmente diferencia
 
@@ -85,4 +86,4 @@ Monte uma matriz ponderada pelas suas tarefas e rode um **piloto curto com o mes
 
 ## Próximo passo
 
-Amplie a comparação em [melhores editores de código com IA](/comparativos/melhores-editores-codigo-ia/), veja a página do [Cursor](/ferramentas/cursor/) e volte ao hub de [ferramentas para desenvolvimento](/ferramentas/desenvolvimento/).
+Amplie a comparação com o método em [melhores editores de código com IA](/comparativos/melhores-editores-codigo-ia/), veja a página do [Cursor](/ferramentas/cursor/) e volte ao hub de [ferramentas para desenvolvimento](/ferramentas/desenvolvimento/). Os critérios usados aqui seguem a nossa [metodologia de avaliação de ferramentas de IA](/artigos/como-avaliamos-ferramentas-de-ia/).
