@@ -2,6 +2,7 @@
 name: "Google Gemma"
 description: "A família Gemma do Google — modelos abertos (Apache 2.0) de 2B a 31B, multimodais, com até 256k de contexto e 140+ idiomas, feitos para rodar localmente. Specs verificados em fonte oficial."
 pubDate: 2026-09-24
+updatedDate: 2026-12-10
 vendor: "Google"
 category: "Modelos de IA"
 pricing: "Aberto (Apache 2.0) — sem custo de licença"
@@ -25,6 +26,18 @@ featured: true
 | Gemma 4 31B | 31B (denso) | 256k | texto + imagem |
 
 A linha vai do **2B** (roda em hardware bem modesto) ao **31B denso** (topo aberto), com suporte a **140+ idiomas** e **modos de raciocínio configuráveis**.
+
+## Preço como API hospedada
+
+Não há custo de licença — os pesos são Apache 2.0. O preço depende do provedor que hospeda o modelo; não existe um preço único da Gemma. Como referência, a **API hospedada no Amazon Bedrock (regiões US East)**, por 1M de tokens, **verificado em 10/12/2026** na [pricing do Bedrock](https://aws.amazon.com/bedrock/pricing/):
+
+| Modelo | Input (US$/1M) | Output (US$/1M) |
+|---|---|---|
+| **Gemma 4 31B** | **0,14** | **0,40** |
+| **Gemma 4 26B A4B** | **0,13** | **0,40** |
+| Gemma 4 E2B | 0,04 | 0,08 |
+
+Outros hosts (Google Cloud, Together, Fireworks etc.) cobram valores próprios — confirme no provedor antes de decidir.
 
 ## Lançamento
 
