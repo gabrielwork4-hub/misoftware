@@ -2,7 +2,7 @@
 title: "Agentes de IA: guia para entender, construir e avaliar"
 description: "Entenda quando um agente faz sentido, como limitar suas ferramentas e qual trilha seguir para construir e operar agentes confiáveis."
 pubDate: "2026-09-22"
-updatedDate: "2026-09-28"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "IA & Modelos"
 silo: ia
@@ -15,60 +15,38 @@ sources:
   - "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview"
   - "https://www.nist.gov/itl/ai-risk-management-framework"
 faq:
-  - q: "O que são agentes de IA?"
+  - q: "Quando NÃO usar um agente de IA?"
     a: >-
-      Um agente de IA é um sistema que interpreta um objetivo, escolhe uma
-      próxima ação, usa ferramentas dentro de limites definidos e observa o
-      resultado para decidir se continua, para ou pede ajuda. O que o
-      caracteriza é esse ciclo de decisão — não uma resposta mais longa.
-      Aprofunde no guia sobre o que são agentes de IA.
-  - q: "Qual a diferença entre um agente de IA e um chatbot?"
+      Quando o caminho correto já é conhecido, quando uma regra ou um workflow
+      determinístico resolve com menos risco, ou quando o custo de um erro é
+      alto e a tarefa não admite variação. Nesses casos, explicite o caminho
+      em vez de delegar a decisão ao modelo. A comparação completa entre
+      agente, chatbot, workflow e regra está no guia sobre o que são agentes
+      de IA.
+  - q: "Como limitar um agente de IA em produção?"
     a: >-
-      Um chatbot responde dentro de uma conversa; um agente escolhe entre ações
-      e ferramentas para atingir um objetivo. O chatbot te dá uma resposta; o
-      agente executa passos (consultar um sistema, chamar uma função) e decide o
-      próximo com base no que observou.
-  - q: "Como criar um agente de IA?"
-    a: >-
-      Comece pelo menor agente possível: um objetivo observável, uma única
-      ferramenta reversível, um formato de saída e uma condição de parada clara.
-      Só amplie a autonomia depois de testar casos normais e adversos. O passo a
-      passo está no tutorial de criação de agente com ferramentas.
-  - q: "Preciso saber programar para criar um agente de IA?"
-    a: >-
-      Para protótipos simples, frameworks e plataformas low-code reduzem a
-      necessidade de código. Mas agentes de produção — com ferramentas,
-      permissões, avaliação e observabilidade — exigem programação e decisões de
-      arquitetura que continuam sendo trabalho de quem constrói.
-  - q: "Agentes de IA são seguros?"
-    a: >-
-      São seguros na medida em que você os limita. Use permissões mínimas,
-      credenciais separadas e aprovação humana para ações externas ou
-      irreversíveis, além de limites de passos, tempo e custo. Sempre que o
-      agente executar código ou acessar a rede, rode-o em uma sandbox com regras
-      aplicadas fora do agente, como faz o OpenShell, lançado pela NVIDIA em
-      setembro de 2026. Antes de aumentar a autonomia, prove que o agente pode
-      ser interrompido, corrigido e revertido.
+      Com permissões mínimas, credenciais separadas e aprovação humana para
+      ações externas ou irreversíveis, além de limites de passos, tempo e
+      custo. Sempre que o agente executar código ou acessar a rede, rode-o
+      em uma sandbox com regras aplicadas fora do agente, como faz o
+      OpenShell, lançado pela NVIDIA em setembro de 2026. Antes de aumentar
+      a autonomia, prove que o agente pode ser interrompido, corrigido e
+      revertido.
 ---
 
-Um agente de IA é útil quando precisa interpretar um objetivo, escolher uma ação e usar ferramentas dentro de limites definidos. Ele não é apenas um chatbot com uma resposta mais longa. A diferença está no ciclo de decisão: o sistema recebe contexto, escolhe um próximo passo, executa uma ferramenta, observa o resultado e decide se deve continuar, parar ou pedir ajuda.
+Um agente de IA vale a pena quando a tarefa varia caso a caso, exige escolher entre ferramentas e se beneficia de decisões intermediárias — e só quando essa variação compensa o custo de avaliar, limitar e observar o sistema. Este guia é o mapa de decisão: quando usar um agente, o que declarar antes de construir, como avaliar e como operar com limites.
 
-O ponto de partida não é adicionar autonomia. É verificar se uma regra ou workflow determinístico já resolve o problema com menos risco. O agente só merece existir quando a variação de caminhos compensa o custo de avaliação, permissões, observabilidade e recuperação.
+Se você ainda não sabe o que é um agente, comece pelo guia [o que são agentes de IA](/artigos/o-que-sao-agentes-de-ia/) — é lá que mora a definição, a diferença para chatbot e workflow e a comparação em tabela. Aqui, o foco é a decisão: o agente só merece existir quando uma regra ou um workflow determinístico não resolve o problema com menos risco.
 
-## Agente, chatbot ou workflow?
-
-| Abordagem | Melhor uso | Risco principal |
-|---|---|---|
-| Regra/integracão | condições previsíveis e saída estável | cobrir exceções demais com regras |
-| Workflow com IA | uma etapa de classificação, extração ou transformação | saída variável sem validação |
-| Chatbot | conversa orientada por contexto e perguntas | resposta convincente, mas incorreta |
-| Agente | escolha entre ações e ferramentas | ciclo autônomo difícil de observar |
+## Quando usar — e quando não usar
 
 Se o caminho correto já é conhecido, prefira explicitá-lo. Se a tarefa exige interpretar linguagem, mas não escolher ações, uma etapa de IA pode ser suficiente. Um agente deve começar com uma tarefa pequena, uma ferramenta reversível e uma condição de parada clara.
 
-## Componentes de um agente
+Não use um agente quando o processo é totalmente previsível, quando o custo de um erro é alto e a tarefa não admite variação, ou quando uma regra simples resolve. Nesses casos, o workflow determinístico é mais fácil de testar, mais barato de manter e mais simples de auditar. Para comparar as quatro abordagens lado a lado, veja a tabela em [o que são agentes de IA](/artigos/o-que-sao-agentes-de-ia/).
 
-Um desenho mínimo precisa declarar:
+## Componentes de um agente — o checklist antes de construir
+
+Antes de escrever código, declare estes oito itens — é o que separa um agente operável de um experimento. A definição de cada componente está em [o que são agentes de IA](/artigos/o-que-sao-agentes-de-ia/); aqui, eles funcionam como checklist de decisão e operação:
 
 - **objetivo:** o que o agente pode tentar concluir;
 - **contexto:** quais dados pode ler e quais não recebe;
@@ -83,7 +61,7 @@ As documentações de [function calling da OpenAI](https://platform.openai.com/d
 
 ## Construa o menor agente possível
 
-Comece com um objetivo observável, como “consultar o status de um pedido e preparar uma resposta para aprovação”. Não comece com “gerenciar todo o atendimento”. Defina uma única ferramenta de leitura, um formato de saída e um conjunto de casos de teste.
+Comece com um objetivo observável, como "classificar uma solicitação, anexar a evidência usada e rotear para a fila certa, sem enviar nada para fora". Não comece com "gerenciar todo o atendimento". Defina uma única ferramenta de leitura, um formato de saída e um conjunto de casos de teste. O passo a passo completo está no [tutorial de criação de agente com ferramentas](/tutoriais/como-criar-agente-ia-com-ferramentas/).
 
 O primeiro protótipo deve registrar:
 
@@ -97,9 +75,7 @@ Inclua entradas ambíguas, dados ausentes, ferramenta indisponível, tentativa d
 
 ## Avalie antes da produção
 
-Monte uma suíte de casos reais e classifique o resultado por qualidade, segurança e custo. Meça precisão da ação, argumentos válidos, recusa correta, latência, consumo, taxa de intervenção e recuperação após falha.
-
-Não avalie apenas o texto final. Uma resposta bem escrita pode esconder uma ferramenta errada ou uma permissão excessiva. Revise o trajeto completo e preserve exemplos de falha para regressão.
+Monte uma suíte de casos reais e classifique o resultado por qualidade, segurança e custo. Não avalie apenas o texto final: uma resposta bem escrita pode esconder uma ferramenta errada ou uma permissão excessiva. O método completo — métricas, segurança e rotina — está no guia [como avaliar agentes de IA](/artigos/como-avaliar-agentes-de-ia/).
 
 ## Operação e limites
 

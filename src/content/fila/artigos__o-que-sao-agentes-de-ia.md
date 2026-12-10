@@ -2,6 +2,7 @@
 title: "Agentes de IA: o que são, como funcionam e quando usar"
 description: "Entenda agentes de IA, seus componentes, limites e critérios para decidir quando usar um agente, um workflow ou uma automação comum."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "IA & Modelos"
 silo: ia
@@ -44,6 +45,17 @@ Um agente de IA é um sistema que recebe um objetivo, interpreta o contexto, dec
 Um chatbot normalmente responde a uma mensagem. Um agente pode consultar uma base, chamar uma API, transformar dados, pedir aprovação e registrar o que fez. Essa autonomia adicional aumenta a capacidade do sistema, mas também aumenta o risco de erro.
 
 Uma automação tradicional segue regras previamente definidas. Um workflow com IA usa um modelo em uma etapa específica, como classificar uma solicitação. Um agente tem mais liberdade para escolher a próxima ação. Quanto maior essa liberdade, mais importante é limitar permissões e criar pontos de intervenção humana.
+
+## Agente, chatbot, workflow ou regra?
+
+| Abordagem | O que faz | Melhor uso | Risco principal |
+|---|---|---|---|
+| Regra / integração | segue condições fixas e saída estável | condições previsíveis | cobrir exceções demais com regras |
+| Workflow com IA | usa o modelo em uma etapa (classificar, extrair, transformar) | uma etapa de linguagem dentro de um fluxo conhecido | saída variável sem validação |
+| Chatbot | responde dentro de uma conversa | conversa orientada por contexto e perguntas | resposta convincente, mas incorreta |
+| Agente | escolhe entre ações e ferramentas para atingir um objetivo | tarefas variáveis com várias ferramentas e decisões intermediárias | ciclo autônomo difícil de observar |
+
+A regra de decisão é simples: se o caminho correto já é conhecido, explicite-o; se só uma etapa precisa de linguagem, use um workflow com IA; se a tarefa exige escolher ações, aí sim considere um agente — e comece pelo menor possível, como mostra o hub de [agentes de IA](/ia/agentes/).
 
 ## Componentes de um agente
 
@@ -88,5 +100,3 @@ Uma boa prova de conceito é um agente que recebe uma solicitação interna, con
 ## Próximo passo
 
 Para entender a arquitetura, avance para o [hub de agentes de IA](/ia/agentes/). Para construir um protótipo, use o [tutorial de agente com ferramentas](/tutoriais/como-criar-agente-ia-com-ferramentas/). Antes de produção, aplique os critérios de [avaliação de agentes](/artigos/como-avaliar-agentes-de-ia/).
-
-> Revisão pendente: adicionar fontes primárias, exemplo testado, versão do modelo e evidências de execução.
