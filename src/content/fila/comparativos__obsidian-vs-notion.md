@@ -1,7 +1,8 @@
 ---
-title: "Obsidian vs Notion: qual ferramenta escolher"
-description: "Comparação entre Obsidian e Notion por modelo de dados, colaboração, portabilidade e privacidade — dois paradigmas diferentes, não duas versões da mesma coisa."
+title: "Obsidian ou Notion? Onde cada um vence (dados, offline, equipe)"
+description: "Obsidian vence em conhecimento pessoal, privacidade e offline; Notion, em colaboração e bases de dados. Compare modelo de dados, portabilidade e preço e decida pelo seu uso."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Ferramentas"
 silo: ferramentas

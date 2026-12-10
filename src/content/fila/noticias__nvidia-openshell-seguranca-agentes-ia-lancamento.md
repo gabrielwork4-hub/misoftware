@@ -1,7 +1,8 @@
 ---
-title: "NVIDIA OpenShell: o que muda na segurança de agentes de IA"
-description: "NVIDIA lançou em 28/09/2026 a Open Agent Safety Platform, com o OpenShell open source para isolar agentes como Claude Code e Codex. Veja o que muda para devs."
+title: "NVIDIA OpenShell: sandbox open source para agentes de IA — o que é"
+description: "O OpenShell roda agentes como Claude Code e Codex em sandbox e aplica regras de rede, arquivos e credenciais fora do agente. Sem GPU NVIDIA. Veja como funciona."
 pubDate: "2026-09-28"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Dev e ferramentas"
 silo: ia

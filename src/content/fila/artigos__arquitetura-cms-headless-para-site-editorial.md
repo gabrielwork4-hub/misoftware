@@ -1,7 +1,8 @@
 ---
-title: "Arquitetura CMS Headless para Site Editorial"
-description: "Como planejar um CMS headless para site editorial: modelo de conteúdo, fluxo de rascunho a publicação, webhooks de rebuild, cache e governança editorial."
+title: "CMS headless para site editorial: quando vale (e quando é exagero)"
+description: "Headless separa conteúdo da apresentação, mas cobra em cache, webhooks e governança. Veja quando poucos autores pedem Markdown versionado e quando vale o CMS."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento

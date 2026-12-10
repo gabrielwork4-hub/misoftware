@@ -1,7 +1,8 @@
 ---
 title: "Idempotência em APIs e Webhooks: guia prático"
-description: "Como evitar efeitos duplicados com idempotency keys, concorrência, retries com backoff e replay seguro — o que muda entre repetir leitura e cobrança."
+description: "Retry sem idempotência vira cobrança duplicada. Use idempotency keys, trate concorrência e replay com segurança — com o padrão da Stripe e a semântica HTTP."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento

@@ -1,7 +1,8 @@
 ---
-title: "Astro para Site Editorial: tutorial completo"
-description: "Construa um site editorial com Astro, collections, layouts, SEO, sitemap, RSS, busca, imagens, deploy e cache."
+title: "Como criar um site em Astro: tutorial editorial com SEO e deploy"
+description: "Crie um site editorial em Astro do zero: collections, layouts, SEO, sitemap, RSS, busca e deploy na Cloudflare — passo a passo, sem framework de CSS obrigatório."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Desenvolvimento"
 silo: desenvolvimento

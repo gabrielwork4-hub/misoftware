@@ -1,7 +1,8 @@
 ---
-title: "Claude Code muda limite de uso de 5 horas: o que muda"
-description: "Desde 25/09/2026, o Claude Code busca um ponto de parada controlado ao atingir o limite de 5 horas, com uma cota fixa tirada do limite semanal. Veja quem tem."
+title: "Claude Code: limite de 5 horas com parada controlada — o que acontece"
+description: "Ao atingir o limite de 5 horas, o Claude Code procura um ponto de parada controlado em vez de cortar a edição. A cota final sai do limite semanal. Veja quem é afetado."
 pubDate: "2026-09-27"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Dev e ferramentas"
 silo: ferramentas
