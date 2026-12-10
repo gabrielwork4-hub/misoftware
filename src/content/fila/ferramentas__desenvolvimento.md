@@ -1,18 +1,26 @@
 ---
-title: "Ferramentas para desenvolvimento: stack essencial por etapa"
-description: "Como montar uma stack de desenvolvimento por etapa — planejamento, código, entrega e operação — conectando ferramentas especializadas certas."
+title: "Ferramentas de desenvolvimento: stack essencial por etapa"
+description: "O mapa das ferramentas de desenvolvimento por etapa — planejamento, código, entrega e operação — com a stack de IA no guia completo, por camada."
 pubDate: "2026-09-22"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "Ferramentas"
 silo: ferramentas
 kind: "hub"
 canonicalPath: "/ferramentas/desenvolvimento/"
-primaryKeyword: "ferramentas para desenvolvimento"
+primaryKeyword: "ferramentas de desenvolvimento"
 draft: false
 sources:
   - "https://docs.github.com/en"
   - "https://developer.mozilla.org/en-US/docs/Learn"
 faq:
+  - q: "Onde está o guia de ferramentas de IA para desenvolvimento?"
+    a: >-
+      No comparativo [Ferramentas para desenvolver software com IA](/comparativos/ferramentas-ia-para-desenvolvimento-de-software/),
+      que organiza a stack por camada — entender, implementar, testar, revisar
+      e operar — com a ferramenta de partida em cada etapa. Esta página é o
+      mapa geral das ferramentas de desenvolvimento; o guia de IA é o
+      conteúdo completo sobre o tema.
   - q: "Existe uma ferramenta única que cobre todo o desenvolvimento?"
     a: >-
       Não existe, e procurar por ela é o erro. Uma stack saudável conecta
@@ -43,6 +51,8 @@ faq:
 ---
 
 Uma stack de desenvolvimento saudável reduz troca de contexto e torna o trabalho repetível. O objetivo não é encontrar uma ferramenta universal — ela não existe — mas conectar soluções especializadas por contratos claros, de modo que cada etapa do ciclo tenha o instrumento certo e nenhuma etapa dependa de improviso.
+
+> **Procurando a stack de IA?** O guia completo está em [Ferramentas para desenvolver software com IA](/comparativos/ferramentas-ia-para-desenvolvimento-de-software/) — a stack por camada, com a ferramenta de partida em cada etapa. Esta página é o mapa geral das ferramentas de desenvolvimento.
 
 ## A stack por etapa do ciclo
 
