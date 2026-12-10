@@ -1,8 +1,8 @@
 ---
 name: "OpenAI GPT"
-description: "A família de modelos GPT da OpenAI — linha GPT-6 (Astra, GPT-6.1 Sol, Luna), GPT-5.6, GPT-5.5 e os modelos de raciocínio da série o — com preços por token e benchmarks verificados em fonte oficial."
+description: "A família de modelos GPT da OpenAI — linha GPT-6.2 (Astra e Sol), GPT-6.1 Sol, Luna, GPT-5.6, GPT-5.5 e os modelos de raciocínio da série o — com preços por token e benchmarks verificados em fonte oficial."
 pubDate: 2026-09-24
-updatedDate: 2026-10-02
+updatedDate: 2026-12-10
 vendor: "OpenAI"
 category: "Modelos de IA"
 pricing: "Pago por token (API) + ChatGPT"
@@ -12,15 +12,17 @@ url: "https://openai.com"
 featured: true
 ---
 
-A família **GPT** da OpenAI é o conjunto de modelos de linguagem por trás do ChatGPT e da API da OpenAI. São modelos **fechados** (acessados por API ou pelos produtos ChatGPT), com o ecossistema de ferramentas mais amplo do mercado. Em setembro de 2026 a linha se organiza em três blocos: a geração **GPT-6** (topo), a geração anterior **GPT-5.6/5.5** e os modelos de raciocínio da **série o**.
+A família **GPT** da OpenAI é o conjunto de modelos de linguagem por trás do ChatGPT e da API da OpenAI. São modelos **fechados** (acessados por API ou pelos produtos ChatGPT), com o ecossistema de ferramentas mais amplo do mercado. O flagship atual é o **GPT-6.2 Astra** (US$ 8 de entrada e US$ 40 de saída por milhão de tokens), mais barato que o GPT-6 Astra anterior. A linha se organiza em três blocos: a geração **GPT-6.2/6.1/6** (topo), a geração anterior **GPT-5.6/5.5** e os modelos de raciocínio da **série o**.
 
 ## Todos os modelos e preços
 
-Preços por 1 milhão de tokens, nível padrão, contexto curto. **Verificado em 02/10/2026** na [pricing oficial da OpenAI](https://developers.openai.com/api/docs/pricing) — preços mudam; confirme na fonte.
+Preços por 1 milhão de tokens, nível padrão, contexto curto. **Verificado em 10/12/2026** na [pricing oficial da OpenAI](https://platform.openai.com/docs/pricing) — preços mudam; confirme na fonte.
 
 | Modelo | Input (US$/1M) | Input em cache (US$/1M) | Output (US$/1M) | Para quê |
 |---|---|---|---|---|
-| GPT-6 Astra | 10 | 1 | 50 | Máxima capacidade, alinhamento |
+| **GPT-6.2 Astra** | **8** | **0,40** | **40** | **Flagship atual: máxima capacidade, alinhamento** |
+| **GPT-6.2 Sol** | **2** | **0,10** | **10** | **Código, uso de computador e trabalho agêntico (atual)** |
+| GPT-6 Astra | 10 | 1 | 50 | Máxima capacidade, alinhamento (anterior) |
 | **GPT-6.1 Sol** | **2** | **0,10** | **10** | Código, uso de computador e trabalho agêntico (atual) |
 | GPT-6 Sol | 2 | 0,20 | 10 | Versão anterior do Sol (substituída pelo 6.1) |
 | GPT-6 Luna | 0,10 | 0,01 | 0,50 | Alto volume, tarefas focadas |
@@ -34,11 +36,13 @@ Preços por 1 milhão de tokens, nível padrão, contexto curto. **Verificado em
 | o3-pro | 20 | — | 80 | Raciocínio pesado |
 | o3-mini | 1,10 | — | 4,40 | Raciocínio econômico |
 
-Nos níveis **Batch** e **Flex**, os preços da linha GPT-6 caem pela metade (GPT-6.1 Sol: US$ 1 / US$ 0,05 / US$ 5). Pedidos de **contexto longo** custam o dobro na entrada (GPT-6.1 Sol: US$ 4 / US$ 0,20 / US$ 15). O traço (—) na coluna de cache indica valor não conferido nesta atualização.
+Nos níveis **Batch** e **Flex**, os preços da linha GPT-6 caem pela metade (GPT-6.1 Sol: US$ 1 / US$ 0,05 / US$ 5). Pedidos de **contexto longo** custam o dobro na entrada (GPT-6.1 Sol: US$ 4 / US$ 0,20 / US$ 15). O traço (—) na coluna de cache indica valor não conferido nesta atualização. GPT-6 Sol, GPT-6 Luna, GPT-6.1 Terra, GPT-5.6 e GPT-5.5 não foram confirmados na pricing oficial nesta leitura (10/12/2026); os valores acima são mantidos com a verificação anterior, de 02/10/2026.
 
 A nomenclatura da linha GPT-6 segue três nomes: **Astra** (capacidade máxima), **Sol** (código/agêntico) e **Luna** (alto volume, mais barato) — o mesmo padrão se repete em GPT-5.6.
 
 ## Lançamento
+
+**GPT-6.2 Astra** é o flagship atual da linha, listado na pricing oficial em 10/12/2026 a US$ 8 de entrada (US$ 0,40 em cache) e US$ 40 de saída por milhão de tokens — mais barato que o GPT-6 Astra (US$ 10 / US$ 50). O **GPT-6.2 Sol** acompanha o mesmo preço do GPT-6.1 Sol (US$ 2 / US$ 0,10 / US$ 10).
 
 **GPT-6 Astra** foi anunciado em **3 de setembro de 2026** como o modelo mais capaz e alinhado da OpenAI. Em **22 de setembro de 2026**, a família ganhou **GPT-6 Sol** (código e fluxos agênticos) e **GPT-6 Luna** (alto volume), a preços por token menores que os da geração GPT-5.6.
 

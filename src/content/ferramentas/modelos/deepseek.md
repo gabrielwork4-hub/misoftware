@@ -1,8 +1,8 @@
 ---
 name: "DeepSeek"
-description: "A família DeepSeek — V4-Flash e V4-Pro, modelos abertos (MIT) com raciocínio embutido, contexto de 1M, preços por token entre os mais baixos do mercado e benchmarks verificados em fonte oficial."
+description: "A família DeepSeek — V4.1-Flash-1017 e V4-Pro-0813, modelos abertos (MIT) com raciocínio embutido, contexto de 1M, preços por token entre os mais baixos do mercado e benchmarks verificados em fonte oficial."
 pubDate: 2026-09-24
-updatedDate: 2026-10-06
+updatedDate: 2026-12-10
 vendor: "DeepSeek"
 category: "Modelos de IA"
 pricing: "Aberto (MIT) + API muito barata"
@@ -16,18 +16,20 @@ A **DeepSeek** é a desenvolvedora chinesa que popularizou modelos de fronteira 
 
 ## Todos os modelos e preços
 
-Preços por 1M de tokens. A DeepSeek pratica **preço variável por horário** (pico × fora de pico). **Verificado em 24/09/2026** na [pricing oficial](https://api-docs.deepseek.com/quick_start/pricing) e nos *model cards* no [Hugging Face](https://huggingface.co/deepseek-ai) — confirme na fonte.
+Preços por 1M de tokens. A DeepSeek pratica **preço variável por horário** (pico × fora de pico). **Verificado em 10/12/2026** na [pricing oficial](https://api-docs.deepseek.com/quick_start/pricing) e nos *model cards* no [Hugging Face](https://huggingface.co/deepseek-ai) — confirme na fonte.
 
 | Modelo | Input (fora de pico / pico) | Output (fora de pico / pico) | Parâmetros | Contexto | Aberto? |
 |---|---|---|---|---|---|
-| DeepSeek-V4-Flash | US$ 0,15 / 0,30 | US$ 0,60 / 1,20 | 284B | 1M | Sim (MIT) |
-| DeepSeek-V4-Pro | US$ 0,66 / 1,32 | US$ 1,98 / 3,96 | 1,6T | 1M | Sim (no HF) |
+| DeepSeek-V4.1-Flash-1017 (`deepseek-flash`) | US$ 0,15 / 0,30 | US$ 0,60 / 1,20 | 284B | 1M | Sim (MIT) |
+| DeepSeek-V4-Pro-0813 (`deepseek-v4-pro`) | US$ 0,66 / 1,32 | US$ 1,98 / 3,96 | 1,6T | 1M | Sim (no HF) |
+
+Entrada em cache: Flash US$ 0,003 (fora de pico) / US$ 0,006 (pico); Pro US$ 0,022 / US$ 0,044. Saída máxima: 384K tokens. O build antigo `deepseek-v4-flash` foi aposentado e é servido pelo V4.1-Flash-1017.
 
 O **Flash** ainda tem visão (entrada de imagem); o **Pro** foca texto de máxima capacidade. Horário de pico: 01:00–04:00 e 06:00–10:00 UTC, dias úteis.
 
 ## Lançamento
 
-A **V4** foi planejada para março de 2026 e liberada ao longo do ano; a build **V4-Flash-0731** publicou os pesos no Hugging Face sob MIT em **31 de julho de 2026**. A grande mudança da geração é unificar general-purpose e raciocínio num modelo só.
+A **V4** foi planejada para março de 2026 e liberada ao longo do ano; a build **V4-Flash-0731** publicou os pesos no Hugging Face sob MIT em **31 de julho de 2026**. A grande mudança da geração é unificar general-purpose e raciocínio num modelo só. Os builds atuais na API são **V4.1-Flash-1017** (`deepseek-flash`) e **V4-Pro-0813** (`deepseek-v4-pro`); os preços não mudaram em relação à verificação anterior.
 
 ## Benchmarks
 

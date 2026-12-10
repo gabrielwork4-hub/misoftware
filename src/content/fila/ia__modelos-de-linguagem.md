@@ -2,7 +2,7 @@
 title: "Modelos de linguagem (LLMs): panorama e comparação"
 description: "O que são LLMs, quem faz os principais modelos, quanto custam por token e como escolher — com tabela comparativa verificada em fonte oficial."
 pubDate: "2026-09-24"
-updatedDate: "2026-10-02"
+updatedDate: "2026-12-10"
 author: "gabriel-barboza"
 category: "IA & Modelos"
 silo: ia
@@ -73,40 +73,40 @@ Quatro variáveis decidem quase toda escolha prática:
 
 ## Comparação das principais famílias
 
-Preços de entrada/saída por 1 milhão de tokens, do modelo *flagship* de cada família. As fechadas de fronteira aparecem primeiro; depois, as principais desafiantes abertas e regionais. **Verificado em 24/09/2026 nas páginas oficiais** — preços e modelos mudam rápido; confirme na fonte antes de decidir.
+Preços de entrada/saída por 1 milhão de tokens, do modelo *flagship* de cada família. As fechadas de fronteira aparecem primeiro; depois, as principais desafiantes abertas e regionais. **Verificado em 10/12/2026 nas páginas oficiais** — preços e modelos mudam rápido; confirme na fonte antes de decidir.
 
 | Família | Criador | Flagship | Contexto | Preço in / out (US$/1M) | Aberto? |
 |---|---|---|---|---|---|
-| [GPT](/ferramentas/modelos/openai-gpt/) | OpenAI | GPT-6 Astra⁹ | grande | 10 / 50 | Não |
+| [GPT](/ferramentas/modelos/openai-gpt/) | OpenAI | GPT-6.2 Astra⁹ | grande | 8 / 40 | Não |
 | [Claude](/ferramentas/modelos/anthropic-claude/) | Anthropic | Opus 5.5 | 1M | 4 / 20 | Não |
-| [Gemini](/ferramentas/modelos/google-gemini/) | Google | Gemini 3.1 Pro⁸ | 1M | 2 / 12¹ | Não |
+| [Gemini](/ferramentas/modelos/google-gemini/) | Google | Gemini 4 Carbon⁸ | 1M | 4 / 20¹ | Não |
 | [Grok](/ferramentas/modelos/xai-grok/) | xAI | Grok 4.7 | 500k | 2 / 6⁶ | Não |
 | [Nova](/ferramentas/modelos/amazon-nova/) | Amazon | Nova Premier | 1M | 1,20 / 4,80 | Não |
 | [Llama](/ferramentas/modelos/meta-llama/) | Meta | Llama 4 | até 10M² | self-host³ | Sim |
 | [Mistral](/ferramentas/modelos/mistral/) | Mistral AI | Mistral Large 3 | ver card | 0,5 / 1,5 | Sim |
-| [DeepSeek](/ferramentas/modelos/deepseek/) | DeepSeek | V4-Pro | 1M | 0,66 / 1,98⁴ | Sim |
+| [DeepSeek](/ferramentas/modelos/deepseek/) | DeepSeek | V4-Pro-0813 | 1M | 0,66 / 1,98⁴ | Sim |
 | [Qwen](/ferramentas/modelos/qwen/) | Alibaba | Qwen3.8-Max | até 1M | API⁵ | Parcial⁵ |
 | [Command](/ferramentas/modelos/cohere-command/) | Cohere | Command A+ | 128k | self-host³ | Sim |
 | [Gemma](/ferramentas/modelos/google-gemma/) | Google | Gemma 4 (31B) | até 256k | self-host³ | Sim |
 | [Phi](/ferramentas/modelos/microsoft-phi/) | Microsoft | Phi-4 | até 128k⁷ | self-host³ | Sim |
 
-¹ Gemini 3.1 Pro cobra por faixa de contexto: US$ 2/1M (entrada até 200k) e US$ 4/1M acima; saída US$ 12/1M (até 200k) e US$ 18/1M acima.
+¹ Gemini 4 Carbon: US$ 4/1M de entrada e US$ 20/1M de saída, cache US$ 0,20/1M. O Gemini 3.1 Pro cobra por faixa de contexto: US$ 2/1M (entrada até 200k) e US$ 4/1M acima; saída US$ 12/1M (até 200k) e US$ 18/1M acima.
 ² Llama 4 Scout anuncia janela de até 10M tokens.
 ³ Modelos abertos (Llama, Mistral, Cohere Command, Gemma, Phi) não têm preço de licença: o custo depende do provedor de inferência ou do seu próprio hardware.
 ⁴ DeepSeek: preço fora de pico; no horário de pico é o dobro.
 ⁵ Qwen3.8-Max (fechado) é acessado pela API da Alibaba Cloud; a linha 3.6 é aberta e gratuita para self-host — por isso "Parcial".
 ⁶ Grok 4.7 sobe para US$ 4/12 acima de 200k tokens de contexto.
 ⁷ Phi: contexto de até 128k na linha Phi-3; confira o valor por modelo no card da Phi-4.
-⁸ O Google anunciou o Gemini 4 Argon em 30/09/2026 (US$ 2 / 10 no lançamento, US$ 4 / 20 depois), mas o acesso ainda é restrito; por isso o flagship disponível segue sendo o 3.1 Pro. Veja a [notícia](/noticias/gemini-4-argon-lancamento-preco-disponibilidade/).
-⁹ Em 29/09/2026 a OpenAI lançou o GPT-6.1 Sol (US$ 2 / 10, cache de entrada a US$ 0,10), o modelo recomendado para código e agentes na linha GPT-6. Veja a [notícia](/noticias/gpt-6-1-sol-lancamento-preco-o-que-muda/).
+⁸ O Gemini 4 Argon (US$ 4 / 20) será descontinuado em 15/12/2026; a partir dessa data as chamadas de API são roteadas automaticamente para o Gemini 4 Carbon, às mesmas tarifas. Veja a [página do Gemini](/ferramentas/modelos/google-gemini/).
+⁹ Em 10/12/2026 o flagship da OpenAI na pricing oficial é o GPT-6.2 Astra (US$ 8 / 40, cache de entrada a US$ 0,40), mais barato que o GPT-6 Astra (US$ 10 / 50). O GPT-6.2 Sol acompanha o preço do GPT-6.1 Sol (US$ 2 / 10, cache US$ 0,10), o modelo recomendado para código e agentes na linha GPT-6. Veja a [notícia](/noticias/gpt-6-1-sol-lancamento-preco-o-que-muda/).
 
 ## As famílias, uma a uma
 
 Cada família tem sua página com lançamento, preços por tier, características de teste e para quem faz sentido:
 
-- **[OpenAI — GPT](/ferramentas/modelos/openai-gpt/):** a linha GPT-6 (Astra, GPT-6.1 Sol e Luna) mais os modelos de raciocínio da série o. Ecossistema mais amplo e integrado ao ChatGPT.
+- **[OpenAI — GPT](/ferramentas/modelos/openai-gpt/):** a linha GPT-6.2/6.1/6 (Astra, GPT-6.2 Sol, GPT-6.1 Sol e Luna) mais os modelos de raciocínio da série o. Ecossistema mais amplo e integrado ao ChatGPT.
 - **[Anthropic — Claude](/ferramentas/modelos/anthropic-claude/):** Opus 5.5, Sonnet 5 e Haiku 4.5. Forte em código, trabalho agêntico longo e seguir instruções com fidelidade.
-- **[Google — Gemini](/ferramentas/modelos/google-gemini/):** família Gemini 3, com contexto de 1M e tiers Flash de baixo custo, e o Gemini 4 Argon anunciado em acesso restrito; integrada ao Google Cloud e ao Workspace.
+- **[Google — Gemini](/ferramentas/modelos/google-gemini/):** família Gemini 4 (Carbon e Neon) e Gemini 3, com contexto de 1M e tiers Flash de baixo custo; o Gemini 4 Argon será descontinuado em 15/12/2026 e substituído pelo Carbon. Integrada ao Google Cloud e ao Workspace.
 - **[Meta — Llama](/ferramentas/modelos/meta-llama/):** família aberta (open weights) com arquitetura MoE e contexto de até 10M. Baixe os pesos e rode no seu ambiente quando privacidade ou custo em escala pesam mais que o topo absoluto.
 - **[Mistral AI](/ferramentas/modelos/mistral/):** a desenvolvedora europeia com a estratégia mais aberta — generalistas sob Apache 2.0/MIT, do compacto Ministral ao Large 3.
 - **[DeepSeek](/ferramentas/modelos/deepseek/):** modelos abertos (MIT) com raciocínio embutido e a melhor relação capacidade/custo em código, por API baratíssima ou self-host.
